@@ -128,6 +128,13 @@ The agents’ code is in a private repository, so the commit IDs below are for t
 | Set 3 run, part 1 | `4f402b9` | 13:50 to 14:20 |
 | Set 3 run, part 2 and scoring | `5903e29` | 14:29 to 14:30 |
 
+The model behind the name `spark-gbrain` is a 4-bit build of Spark-X2.6-4B with refusals removed (“abliterated”). Results may differ on the original model.
+
+- **File:** `Spark-X2.6-4B-abliterated-FIT-BALANCED-3G-Q4_K_M.gguf`, from `SC117/Spark-X2.6-4B-abliterated-FIT-GGUF` on Hugging Face
+- **File SHA-256:** `6fc01953c2c13b111fb5efabf2b7c94e916a42c8ad8f28f005378035b6fc28c3`
+- **Server:** llama.cpp build b11308, Vulkan
+- **Settings sent:** temperature 0, up to 180 tokens, thinking off
+
 SHA-256 of the set 3 files:
 
 - **Test lines:** `7f800a214d66f2b60f8b849df84b36d639c4878da27addaef1832eeea5172541`
