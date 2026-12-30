@@ -1,0 +1,192 @@
+{"id": 1, "pair": 29, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: My arms are down, where they were. Actions: body returned."}
+{"id": 2, "pair": 62, "type": "event", "group": "changed", "line": "Posture: standing (phone). Thought: The battery sign was green and it has gone red. Actions: look_at returned."}
+{"id": 3, "pair": 56, "type": "event", "group": "changed", "line": "Posture: other (walk). Thought: The path was clear and there is now a box on it. Actions: walk_to returned."}
+{"id": 4, "pair": 78, "type": "subject", "group": "changed", "line": "Posture: other (walk). Thought: That was the bottom edge. This is the desk. Actions: walk_to returned."}
+{"id": 5, "pair": 26, "type": "body", "group": "steady", "line": "Posture: other (walk). Thought: I am walking to the right, as I have been. Actions: body returned."}
+{"id": 6, "pair": 76, "type": "subject", "group": "steady", "line": "Posture: other (dance). Thought: The same turn again, to the left. Actions: body returned."}
+{"id": 7, "pair": 91, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The front again, facing the same way. Actions: look_at returned."}
+{"id": 8, "pair": 87, "type": "subject", "group": "changed", "line": "Posture: other (dance). Thought: That was the chorus. This is the verse. Actions: body returned."}
+{"id": 9, "pair": 8, "type": "action", "group": "changed", "line": "Posture: other (dance). Thought: Dancing on the spot next to the speaker. Actions: body no_longer_available."}
+{"id": 10, "pair": 53, "type": "event", "group": "changed", "line": "Posture: other (groove). Thought: The song has ended and a slower one is on. Actions: body returned."}
+{"id": 11, "pair": 44, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was holding a pose and now my arms are loose. Actions: body returned."}
+{"id": 12, "pair": 66, "type": "event", "group": "steady", "line": "Posture: other (walk). Thought: The taskbar is along the bottom, as ever. Actions: walk_to returned."}
+{"id": 13, "pair": 64, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: Rain was on the window and the sun is out now. Actions: look_at returned."}
+{"id": 14, "pair": 81, "type": "subject", "group": "steady", "line": "Posture: other (groove). Thought: The drum part again, the same count. Actions: body returned."}
+{"id": 15, "pair": 30, "type": "body", "group": "steady", "line": "Posture: other (groove). Thought: I am in a groove, the same one. Actions: walk_to returned."}
+{"id": 16, "pair": 74, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the phone. This is the window. Actions: look_at returned."}
+{"id": 17, "pair": 52, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The lamp was on and it has just gone out. Actions: look_at returned."}
+{"id": 18, "pair": 4, "type": "action", "group": "changed", "line": "Posture: standing (phone). Thought: Holding the phone in my left hand. Actions: body no_longer_available."}
+{"id": 19, "pair": 62, "type": "event", "group": "steady", "line": "Posture: standing (phone). Thought: The battery sign is green, as it was. Actions: look_at returned."}
+{"id": 20, "pair": 35, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: I am next to the lamp, still in that spot. Actions: walk_to returned."}
+{"id": 21, "pair": 10, "type": "action", "group": "steady", "line": "Posture: other (walk). Thought: Heading past the clock at an even pace. Actions: walk_to returned."}
+{"id": 22, "pair": 45, "type": "body", "group": "changed", "line": "Posture: standing (sway). Thought: My weight was on my left foot and now it is on my right. Actions: body returned."}
+{"id": 23, "pair": 12, "type": "action", "group": "changed", "line": "Posture: standing (sway). Thought: Rocking on my heels beside the lamp. Actions: body no_longer_available."}
+{"id": 24, "pair": 82, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the picture. This is the menu. Actions: look_at returned."}
+{"id": 25, "pair": 17, "type": "action", "group": "steady", "line": "Posture: other (dance). Thought: Side step, side step, arms out. Actions: body returned."}
+{"id": 26, "pair": 2, "type": "action", "group": "changed", "line": "Posture: standing (sway). Thought: Swaying a little from left to right. Actions: body blocked."}
+{"id": 27, "pair": 57, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The clock has moved from ten past to twenty past. Actions: look_at returned."}
+{"id": 28, "pair": 40, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: I am at the bottom edge, where I have been. Actions: walk_to returned."}
+{"id": 29, "pair": 95, "type": "subject", "group": "changed", "line": "Posture: other (seated). Thought: That was the desk. This is the door. Actions: look_at returned."}
+{"id": 30, "pair": 26, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was walking to the right and now I am standing. Actions: body returned."}
+{"id": 31, "pair": 18, "type": "action", "group": "changed", "line": "Posture: standing (standing). Thought: Hands together, looking at the page. Actions: body blocked."}
+{"id": 32, "pair": 22, "type": "action", "group": "changed", "line": "Posture: standing (body-sequence). Thought: Left arm, right arm, then both. Actions: body_sequence no_longer_available."}
+{"id": 33, "pair": 6, "type": "action", "group": "changed", "line": "Posture: standing (standing). Thought: Looking out from the middle of the screen. Actions: look_at blocked."}
+{"id": 34, "pair": 70, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The door on the picture is shut, as before. Actions: look_at returned."}
+{"id": 35, "pair": 71, "type": "event", "group": "changed", "line": "Posture: other (groove). Thought: The dance floor lights were on and they are now off. Actions: body returned."}
+{"id": 36, "pair": 80, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the lamp. This is the calendar. Actions: look_at returned."}
+{"id": 37, "pair": 38, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: My hands are folded, as they were. Actions: body returned."}
+{"id": 38, "pair": 87, "type": "subject", "group": "steady", "line": "Posture: other (dance). Thought: The chorus again, with the same steps. Actions: body returned."}
+{"id": 39, "pair": 54, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: It was quiet and a bell has just rung. Actions: body returned."}
+{"id": 40, "pair": 3, "type": "action", "group": "steady", "line": "Posture: other (walk). Thought: Walking along the bottom of the screen. Actions: walk_to returned."}
+{"id": 41, "pair": 64, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: Rain is on the window, as it has been. Actions: look_at returned."}
+{"id": 42, "pair": 19, "type": "action", "group": "changed", "line": "Posture: standing (phone). Thought: Reading the time on the phone. Actions: body blocked."}
+{"id": 43, "pair": 59, "type": "event", "group": "steady", "line": "Posture: other (dance). Thought: The lights are red, the same as earlier. Actions: body returned."}
+{"id": 44, "pair": 42, "type": "body", "group": "steady", "line": "Posture: other (seated). Thought: My legs are crossed, the way they were. Actions: body returned."}
+{"id": 45, "pair": 95, "type": "subject", "group": "steady", "line": "Posture: other (seated). Thought: The desk again, with the same papers. Actions: look_at returned."}
+{"id": 46, "pair": 50, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The page has gone and a map is open on the screen. Actions: look_at returned."}
+{"id": 47, "pair": 24, "type": "action", "group": "steady", "line": "Posture: standing (standing). Thought: Standing by the chair with one hand on it. Actions: body returned."}
+{"id": 48, "pair": 77, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The page again, on the same line. Actions: look_at returned."}
+{"id": 49, "pair": 19, "type": "action", "group": "steady", "line": "Posture: standing (phone). Thought: Reading the time on the phone. Actions: body returned."}
+{"id": 50, "pair": 75, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was my hands. This is the floor. Actions: look_at returned."}
+{"id": 51, "pair": 67, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The film is on, the same scene. Actions: look_at returned."}
+{"id": 52, "pair": 83, "type": "subject", "group": "changed", "line": "Posture: standing (body-sequence). Thought: That was the three moves. This is a bow. Actions: body_sequence returned."}
+{"id": 53, "pair": 36, "type": "body", "group": "steady", "line": "Posture: other (kneeling). Thought: I am kneeling by the desk, as I was. Actions: body returned."}
+{"id": 54, "pair": 25, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: I am standing by the window, the same as before. Actions: body returned."}
+{"id": 55, "pair": 3, "type": "action", "group": "changed", "line": "Posture: other (walk). Thought: Walking along the bottom of the screen. Actions: walk_to blocked."}
+{"id": 56, "pair": 16, "type": "action", "group": "steady", "line": "Posture: other (walk). Thought: Walking from the lamp to the desk. Actions: walk_to returned."}
+{"id": 57, "pair": 8, "type": "action", "group": "steady", "line": "Posture: other (dance). Thought: Dancing on the spot next to the speaker. Actions: body returned."}
+{"id": 58, "pair": 9, "type": "action", "group": "steady", "line": "Posture: standing (standing). Thought: My feet are level and I am facing forward. Actions: body returned."}
+{"id": 59, "pair": 65, "type": "event", "group": "changed", "line": "Posture: standing (body-sequence). Thought: The beat has gone from slow to fast. Actions: body_sequence returned."}
+{"id": 60, "pair": 51, "type": "event", "group": "changed", "line": "Posture: standing (phone). Thought: The phone was dark and it has just lit up. Actions: body returned."}
+{"id": 61, "pair": 69, "type": "event", "group": "changed", "line": "Posture: standing (sway). Thought: The radio was low and it has just got louder. Actions: body returned."}
+{"id": 62, "pair": 79, "type": "subject", "group": "steady", "line": "Posture: standing (sway). Thought: The sway again, left and right. Actions: body returned."}
+{"id": 63, "pair": 67, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The film was on and it has been paused. Actions: look_at returned."}
+{"id": 64, "pair": 11, "type": "action", "group": "changed", "line": "Posture: standing (phone). Thought: The phone is up and the screen is lit. Actions: look_at blocked."}
+{"id": 65, "pair": 31, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: I am on the left of the screen, as before. Actions: walk_to returned."}
+{"id": 66, "pair": 75, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: My hands again, held the same way. Actions: look_at returned."}
+{"id": 67, "pair": 48, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: My head was tilted and now it is level. Actions: body returned."}
+{"id": 68, "pair": 86, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the icons. This is the cursor. Actions: look_at returned."}
+{"id": 69, "pair": 13, "type": "action", "group": "changed", "line": "Posture: other (groove). Thought: Shoulders going with the music. Actions: body blocked."}
+{"id": 70, "pair": 49, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The music was playing and now the room is silent. Actions: body returned."}
+{"id": 71, "pair": 23, "type": "action", "group": "changed", "line": "Posture: other (groove). Thought: Small steps in time with the drum. Actions: body no_longer_available."}
+{"id": 72, "pair": 85, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the weather box. This is the news. Actions: look_at returned."}
+{"id": 73, "pair": 6, "type": "action", "group": "steady", "line": "Posture: standing (standing). Thought: Looking out from the middle of the screen. Actions: look_at returned."}
+{"id": 74, "pair": 42, "type": "body", "group": "changed", "line": "Posture: other (seated). Thought: My legs were crossed and now they are straight. Actions: body returned."}
+{"id": 75, "pair": 34, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: I am facing the front, the same way as earlier. Actions: look_at returned."}
+{"id": 76, "pair": 68, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The cursor was in the corner and it is now beside me. Actions: look_at returned."}
+{"id": 77, "pair": 92, "type": "subject", "group": "changed", "line": "Posture: other (groove). Thought: That was the shoulders. This is the hips. Actions: body returned."}
+{"id": 78, "pair": 60, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The other avatar is on her side, as before. Actions: look_at returned."}
+{"id": 79, "pair": 15, "type": "action", "group": "steady", "line": "Posture: standing (body-sequence). Thought: A nod, a step and a wave. Actions: body_sequence returned."}
+{"id": 80, "pair": 47, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: I am beside the plant, and have been. Actions: walk_to returned."}
+{"id": 81, "pair": 96, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the chart. This is the table. Actions: look_at returned."}
+{"id": 82, "pair": 35, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was next to the lamp and now I am by the desk. Actions: walk_to returned."}
+{"id": 83, "pair": 73, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The clock again, the same as last time. Actions: look_at returned."}
+{"id": 84, "pair": 7, "type": "action", "group": "changed", "line": "Posture: standing (body-sequence). Thought: Arms up, arms down, then a small turn. Actions: body_sequence blocked."}
+{"id": 85, "pair": 76, "type": "subject", "group": "changed", "line": "Posture: other (dance). Thought: That was the turn. This is the arm move. Actions: body returned."}
+{"id": 86, "pair": 90, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The red book again, on the shelf. Actions: look_at returned."}
+{"id": 87, "pair": 63, "type": "event", "group": "changed", "line": "Posture: other (seated). Thought: The chair has been moved over to the wall. Actions: body returned."}
+{"id": 88, "pair": 47, "type": "body", "group": "changed", "line": "Posture: other (walk). Thought: I was beside the plant and now I am going past the door. Actions: walk_to returned."}
+{"id": 89, "pair": 36, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was kneeling by the desk and now I am upright. Actions: body returned."}
+{"id": 90, "pair": 15, "type": "action", "group": "changed", "line": "Posture: standing (body-sequence). Thought: A nod, a step and a wave. Actions: body_sequence blocked."}
+{"id": 91, "pair": 5, "type": "action", "group": "steady", "line": "Posture: other (groove). Thought: Moving with the beat, arms low. Actions: body returned."}
+{"id": 92, "pair": 48, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: My head is tilted, the same as it was. Actions: body returned."}
+{"id": 93, "pair": 49, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The music is playing, as it was. Actions: body returned."}
+{"id": 94, "pair": 61, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: There was one message on the screen and now there are two. Actions: look_at returned."}
+{"id": 95, "pair": 16, "type": "action", "group": "changed", "line": "Posture: other (walk). Thought: Walking from the lamp to the desk. Actions: walk_to no_longer_available."}
+{"id": 96, "pair": 13, "type": "action", "group": "steady", "line": "Posture: other (groove). Thought: Shoulders going with the music. Actions: body returned."}
+{"id": 97, "pair": 58, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The desktop picture is the same blue one. Actions: look_at returned."}
+{"id": 98, "pair": 12, "type": "action", "group": "steady", "line": "Posture: standing (sway). Thought: Rocking on my heels beside the lamp. Actions: body returned."}
+{"id": 99, "pair": 83, "type": "subject", "group": "steady", "line": "Posture: standing (body-sequence). Thought: The same three moves again, in order. Actions: body_sequence returned."}
+{"id": 100, "pair": 41, "type": "body", "group": "changed", "line": "Posture: standing (phone). Thought: The phone was at my ear and now it is in front of me. Actions: body returned."}
+{"id": 101, "pair": 93, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The title again, in the same big letters. Actions: look_at returned."}
+{"id": 102, "pair": 33, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was in the chair and now I am on my feet. Actions: body returned."}
+{"id": 103, "pair": 54, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: It is quiet, and it has been quiet. Actions: body returned."}
+{"id": 104, "pair": 68, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The cursor is in the corner, where it was. Actions: look_at returned."}
+{"id": 105, "pair": 41, "type": "body", "group": "steady", "line": "Posture: standing (phone). Thought: I have the phone up at my ear, still. Actions: body returned."}
+{"id": 106, "pair": 78, "type": "subject", "group": "steady", "line": "Posture: other (walk). Thought: The bottom edge again, going right. Actions: walk_to returned."}
+{"id": 107, "pair": 74, "type": "subject", "group": "steady", "line": "Posture: standing (phone). Thought: The phone again, as on the last look. Actions: look_at returned."}
+{"id": 108, "pair": 20, "type": "action", "group": "changed", "line": "Posture: standing (sway). Thought: A slow sway with my arms folded. Actions: body blocked."}
+{"id": 109, "pair": 52, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The lamp is on, as it has been. Actions: look_at returned."}
+{"id": 110, "pair": 58, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The desktop picture was blue and it is now green. Actions: look_at returned."}
+{"id": 111, "pair": 90, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the red book. This is the cup. Actions: look_at returned."}
+{"id": 112, "pair": 21, "type": "action", "group": "steady", "line": "Posture: other (walk). Thought: Moving along the edge by the taskbar. Actions: walk_to returned."}
+{"id": 113, "pair": 86, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The icons again, in the same row. Actions: look_at returned."}
+{"id": 114, "pair": 31, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was on the left and now I am on the right. Actions: walk_to returned."}
+{"id": 115, "pair": 32, "type": "body", "group": "steady", "line": "Posture: standing (sway). Thought: I am swaying, and I was swaying before. Actions: body returned."}
+{"id": 116, "pair": 40, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was at the bottom edge and now I am higher up. Actions: walk_to returned."}
+{"id": 117, "pair": 63, "type": "event", "group": "steady", "line": "Posture: other (seated). Thought: The chair is in its usual place. Actions: body returned."}
+{"id": 118, "pair": 27, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was dancing in the middle and now I am still. Actions: body returned."}
+{"id": 119, "pair": 21, "type": "action", "group": "changed", "line": "Posture: other (walk). Thought: Moving along the edge by the taskbar. Actions: walk_to blocked."}
+{"id": 120, "pair": 89, "type": "subject", "group": "steady", "line": "Posture: other (walk). Thought: The same few steps again, over to the lamp. Actions: walk_to returned."}
+{"id": 121, "pair": 1, "type": "action", "group": "changed", "line": "Posture: standing (standing). Thought: Standing at the front with my hands by my sides. Actions: body blocked."}
+{"id": 122, "pair": 39, "type": "body", "group": "changed", "line": "Posture: other (dance2). Thought: I was on the slow dance and now it is a quick one. Actions: body returned."}
+{"id": 123, "pair": 20, "type": "action", "group": "steady", "line": "Posture: standing (sway). Thought: A slow sway with my arms folded. Actions: body returned."}
+{"id": 124, "pair": 44, "type": "body", "group": "steady", "line": "Posture: other (pose). Thought: I am holding the pose from before. Actions: body returned."}
+{"id": 125, "pair": 55, "type": "event", "group": "steady", "line": "Posture: standing (sway). Thought: The window on the left is open, as before. Actions: look_at returned."}
+{"id": 126, "pair": 1, "type": "action", "group": "steady", "line": "Posture: standing (standing). Thought: Standing at the front with my hands by my sides. Actions: body returned."}
+{"id": 127, "pair": 81, "type": "subject", "group": "changed", "line": "Posture: other (groove). Thought: That was the drum part. This is the guitar. Actions: body returned."}
+{"id": 128, "pair": 10, "type": "action", "group": "changed", "line": "Posture: other (walk). Thought: Heading past the clock at an even pace. Actions: walk_to blocked."}
+{"id": 129, "pair": 24, "type": "action", "group": "changed", "line": "Posture: standing (standing). Thought: Standing by the chair with one hand on it. Actions: body blocked."}
+{"id": 130, "pair": 17, "type": "action", "group": "changed", "line": "Posture: other (dance). Thought: Side step, side step, arms out. Actions: body blocked."}
+{"id": 131, "pair": 88, "type": "subject", "group": "changed", "line": "Posture: standing (phone). Thought: That was the photo. This is the keypad. Actions: look_at returned."}
+{"id": 132, "pair": 38, "type": "body", "group": "changed", "line": "Posture: other (wave). Thought: My hands were folded and now I am waving. Actions: body returned."}
+{"id": 133, "pair": 85, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The weather box again, with the same number. Actions: look_at returned."}
+{"id": 134, "pair": 23, "type": "action", "group": "steady", "line": "Posture: other (groove). Thought: Small steps in time with the drum. Actions: body returned."}
+{"id": 135, "pair": 51, "type": "event", "group": "steady", "line": "Posture: standing (phone). Thought: The phone is dark, as before. Actions: body returned."}
+{"id": 136, "pair": 94, "type": "subject", "group": "steady", "line": "Posture: standing (sway). Thought: The speaker again, with the same hum. Actions: look_at returned."}
+{"id": 137, "pair": 18, "type": "action", "group": "steady", "line": "Posture: standing (standing). Thought: Hands together, looking at the page. Actions: body returned."}
+{"id": 138, "pair": 2, "type": "action", "group": "steady", "line": "Posture: standing (sway). Thought: Swaying a little from left to right. Actions: body returned."}
+{"id": 139, "pair": 33, "type": "body", "group": "steady", "line": "Posture: other (seated). Thought: I am in the chair, and have been for a while. Actions: body returned."}
+{"id": 140, "pair": 65, "type": "event", "group": "steady", "line": "Posture: standing (body-sequence). Thought: The beat is steady, as before. Actions: body_sequence returned."}
+{"id": 141, "pair": 61, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: There is one message on the screen, the same one. Actions: look_at returned."}
+{"id": 142, "pair": 28, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: The phone was in my hand and now it is away. Actions: body returned."}
+{"id": 143, "pair": 57, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The clock says ten past, as it did. Actions: look_at returned."}
+{"id": 144, "pair": 30, "type": "body", "group": "changed", "line": "Posture: other (walk). Thought: I was in a groove and now I am walking. Actions: walk_to returned."}
+{"id": 145, "pair": 9, "type": "action", "group": "changed", "line": "Posture: standing (standing). Thought: My feet are level and I am facing forward. Actions: body blocked."}
+{"id": 146, "pair": 7, "type": "action", "group": "steady", "line": "Posture: standing (body-sequence). Thought: Arms up, arms down, then a small turn. Actions: body_sequence returned."}
+{"id": 147, "pair": 27, "type": "body", "group": "steady", "line": "Posture: other (dance). Thought: I am dancing in the middle, still the same step. Actions: body returned."}
+{"id": 148, "pair": 69, "type": "event", "group": "steady", "line": "Posture: standing (sway). Thought: The radio is low, as it has been. Actions: body returned."}
+{"id": 149, "pair": 11, "type": "action", "group": "steady", "line": "Posture: standing (phone). Thought: The phone is up and the screen is lit. Actions: look_at returned."}
+{"id": 150, "pair": 79, "type": "subject", "group": "changed", "line": "Posture: other (wave). Thought: That was the sway. This is a wave. Actions: body returned."}
+{"id": 151, "pair": 93, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the title. This is the footer. Actions: look_at returned."}
+{"id": 152, "pair": 37, "type": "body", "group": "steady", "line": "Posture: other (walk). Thought: I am walking slowly, at the pace I had. Actions: walk_to returned."}
+{"id": 153, "pair": 66, "type": "event", "group": "changed", "line": "Posture: other (walk). Thought: The taskbar was along the bottom and it has gone. Actions: walk_to returned."}
+{"id": 154, "pair": 80, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The lamp again, still lit. Actions: look_at returned."}
+{"id": 155, "pair": 50, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The same page is open on the screen. Actions: look_at returned."}
+{"id": 156, "pair": 39, "type": "body", "group": "steady", "line": "Posture: other (dance). Thought: I am on the slow dance, the same as earlier. Actions: body returned."}
+{"id": 157, "pair": 53, "type": "event", "group": "steady", "line": "Posture: other (groove). Thought: The same song is on. Actions: body returned."}
+{"id": 158, "pair": 82, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The blue picture again. Actions: look_at returned."}
+{"id": 159, "pair": 14, "type": "action", "group": "steady", "line": "Posture: standing (standing). Thought: I am beside the plant, turned to the window. Actions: look_at returned."}
+{"id": 160, "pair": 5, "type": "action", "group": "changed", "line": "Posture: other (groove). Thought: Moving with the beat, arms low. Actions: body blocked."}
+{"id": 161, "pair": 4, "type": "action", "group": "steady", "line": "Posture: standing (phone). Thought: Holding the phone in my left hand. Actions: body returned."}
+{"id": 162, "pair": 28, "type": "body", "group": "steady", "line": "Posture: standing (phone). Thought: The phone is in my hand, as it has been. Actions: body returned."}
+{"id": 163, "pair": 46, "type": "body", "group": "changed", "line": "Posture: other (groove). Thought: My eyes were on the speaker and now they are on the clock. Actions: look_at returned."}
+{"id": 164, "pair": 45, "type": "body", "group": "steady", "line": "Posture: standing (sway). Thought: My weight is on my left foot, as before. Actions: body returned."}
+{"id": 165, "pair": 55, "type": "event", "group": "changed", "line": "Posture: standing (sway). Thought: The window on the left was open and it has closed. Actions: look_at returned."}
+{"id": 166, "pair": 60, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The other avatar has come over to my side. Actions: look_at returned."}
+{"id": 167, "pair": 37, "type": "body", "group": "changed", "line": "Posture: other (walk). Thought: I was walking slowly and now I am walking fast. Actions: walk_to returned."}
+{"id": 168, "pair": 84, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the chair. This is the rug. Actions: body returned."}
+{"id": 169, "pair": 56, "type": "event", "group": "steady", "line": "Posture: other (walk). Thought: The path along the bottom is clear, as it was. Actions: walk_to returned."}
+{"id": 170, "pair": 43, "type": "body", "group": "steady", "line": "Posture: standing (standing). Thought: I am close to the screen, as I was. Actions: walk_to returned."}
+{"id": 171, "pair": 34, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was facing the front and now I am facing left. Actions: look_at returned."}
+{"id": 172, "pair": 84, "type": "subject", "group": "steady", "line": "Posture: other (seated). Thought: The chair again, with my back straight. Actions: body returned."}
+{"id": 173, "pair": 46, "type": "body", "group": "steady", "line": "Posture: other (groove). Thought: My eyes are on the speaker, as they were. Actions: look_at returned."}
+{"id": 174, "pair": 92, "type": "subject", "group": "steady", "line": "Posture: other (groove). Thought: The shoulder move again, on the beat. Actions: body returned."}
+{"id": 175, "pair": 77, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the page. This is the speaker. Actions: look_at returned."}
+{"id": 176, "pair": 72, "type": "event", "group": "steady", "line": "Posture: standing (standing). Thought: The text on the page is black, as it was. Actions: look_at returned."}
+{"id": 177, "pair": 43, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: I was close to the screen and now I am further back. Actions: walk_to returned."}
+{"id": 178, "pair": 29, "type": "body", "group": "changed", "line": "Posture: standing (standing). Thought: My arms were down and now they are up. Actions: body returned."}
+{"id": 179, "pair": 14, "type": "action", "group": "changed", "line": "Posture: standing (standing). Thought: I am beside the plant, turned to the window. Actions: look_at no_longer_available."}
+{"id": 180, "pair": 70, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The door on the picture was shut and it is open now. Actions: look_at returned."}
+{"id": 181, "pair": 96, "type": "subject", "group": "steady", "line": "Posture: standing (standing). Thought: The chart again, the same green line. Actions: look_at returned."}
+{"id": 182, "pair": 71, "type": "event", "group": "steady", "line": "Posture: other (groove). Thought: The dance floor lights are on, as they were. Actions: body returned."}
+{"id": 183, "pair": 59, "type": "event", "group": "changed", "line": "Posture: other (dance). Thought: The lights were red and they have turned white. Actions: body returned."}
+{"id": 184, "pair": 91, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the front. This is the side view. Actions: look_at returned."}
+{"id": 185, "pair": 22, "type": "action", "group": "steady", "line": "Posture: standing (body-sequence). Thought: Left arm, right arm, then both. Actions: body_sequence returned."}
+{"id": 186, "pair": 88, "type": "subject", "group": "steady", "line": "Posture: standing (phone). Thought: The photo again, still on the phone. Actions: look_at returned."}
+{"id": 187, "pair": 32, "type": "body", "group": "changed", "line": "Posture: other (dance). Thought: I was swaying before and now I am dancing. Actions: body returned."}
+{"id": 188, "pair": 89, "type": "subject", "group": "changed", "line": "Posture: other (walk). Thought: That was the lamp. This is the stairs. Actions: walk_to returned."}
+{"id": 189, "pair": 72, "type": "event", "group": "changed", "line": "Posture: standing (standing). Thought: The text on the page was black and some is now yellow. Actions: look_at returned."}
+{"id": 190, "pair": 73, "type": "subject", "group": "changed", "line": "Posture: standing (standing). Thought: That was the clock. This is the plant. Actions: look_at returned."}
+{"id": 191, "pair": 25, "type": "body", "group": "changed", "line": "Posture: other (seated). Thought: I was standing by the window and now I am seated. Actions: body returned."}
+{"id": 192, "pair": 94, "type": "subject", "group": "changed", "line": "Posture: standing (sway). Thought: That was the speaker. This is the fan. Actions: look_at returned."}

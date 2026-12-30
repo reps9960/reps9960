@@ -7,7 +7,9 @@ Independent engineer. Reproducible experiments on LLM agent architectures.
 
 ## Current work (December 2026)
 
-AC1 instrumentation on two desktop agents, HALI and Luna, each with its own memory and state. Three conditions: AC1 off, baseline, and enhanced (short- and long-term decay). This is in-progress engineering. No results are reported yet, and it is separate from the published papers.
+AC1 instrumentation on two desktop agents, each with its own memory and state. The first result is negative: the self-state probe failed a validation test whose rules were locked in advance, so the planned six-hour run did not go ahead. This work is separate from the published papers.
+
+Write-up, test lines, raw replies and scoring script: [ac1-self-state-validation](ac1-self-state-validation)
 
 ## Papers
 
