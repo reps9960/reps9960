@@ -5,6 +5,10 @@ Independent engineer. Reproducible experiments on LLM agent architectures.
 - ORCID: [0009-0007-5470-1127](https://orcid.org/0009-0007-5470-1127)
 - Site: [quantumbug.uk/research/ac1-loop.html](https://quantumbug.uk/research/ac1-loop.html)
 
+## Current work (December 2026)
+
+AC1 instrumentation on two desktop agents, HALI and Luna, each with its own memory and state. Three conditions: AC1 off, baseline, and enhanced (short- and long-term decay). This is in-progress engineering. No results are reported yet, and it is separate from the published papers.
+
 ## Papers
 
 - Wilson, G. (2026). *A Controlled Replication of a Self-Model Loop for Language-Model Agents: Controls, Confounds, and Finite-Horizon Path Dependence* (v1.1). [10.5281/zenodo.22236002](https://doi.org/10.5281/zenodo.22236002)
