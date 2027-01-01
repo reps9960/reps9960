@@ -5,7 +5,13 @@ Independent engineer. Reproducible experiments on LLM agent architectures.
 - ORCID: [0009-0007-5470-1127](https://orcid.org/0009-0007-5470-1127)
 - Site: [quantumbug.uk/research/ac1-loop.html](https://quantumbug.uk/research/ac1-loop.html)
 
-## Current work (December 2026)
+## Current work (January 2027 — ongoing)
+
+Ongoing AC1 3-arm crossover experiments on two unattended desktop agents (Agent A and Agent B) using `gemma-4-26b-a4b-it-qat-q4_0` with a required tool-argument observation field and `spark-gbrain` paired probes. A 36-minute pilot (`a07386e4`) confirmed zero stalls, zero model evictions, 98.9% expression verification, and a 3.4% probe skip rate, with no Enhanced-over-Placebo advantage yet due to `asserting` lock-in; a full 180-minute crossover is pending.
+
+Ongoing write-up and pilot results: [ac1-tool-thought-crossover](ac1-tool-thought-crossover)
+
+## Earlier work (December 2026)
 
 AC1 instrumentation on two desktop agents, each with its own memory and state. The first result is negative: the self-state probe failed a validation test whose rules were locked in advance, so the planned six-hour run did not go ahead. This work is separate from the earlier papers.
 
